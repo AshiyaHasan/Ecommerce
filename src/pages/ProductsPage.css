@@ -1,0 +1,40 @@
+.products-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.products-header {
+  padding: 24px 20px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.products-header::before {
+  content: '';
+  display: none;
+}
+
+.products-header::after {
+  content: '';
+  display: none;
+}
+
+.products-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.products-header p {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}

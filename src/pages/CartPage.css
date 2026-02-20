@@ -1,0 +1,39 @@
+.cart-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cart-header {
+  padding: 24px 20px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.cart-header::before {
+  content: '';
+  display: none;
+}
+
+.cart-header::after {
+  content: '';
+  display: none;
+}
+
+.cart-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.cart-header p {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}

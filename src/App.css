@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.app { max-width: 100%; margin: 0; padding: 0; background: #ffffff; overflow-x: hidden; width: 100%; box-sizing: border-box; }
+.app-content { margin-left: 260px; flex: 1; }
+.app.logged-in { display: flex; }
+header { display: flex; gap: 16px; align-items: center; justify-content: flex-end; padding: 12px 24px; background: #ffffff; width: 100%; box-sizing: border-box; border-bottom: 1px solid #e5e7eb; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04); }
+.app:not(.logged-in) header { display: none; }
+main { margin-top: 0; box-sizing: border-box; }
+
+/* Navigation */
+nav a { color: #1f6feb; text-decoration: none; padding: 6px 8px; border-radius: 4px }
+nav a:hover { background: rgba(31,111,235,0.06) }
+nav button { background: #ff6b6b; color: white; border: none; padding: 6px 10px; border-radius: 4px; cursor: pointer }
+nav button:hover { opacity: 0.95 }
+
+/* NavLink styles */
+.nav-link { color: #1f6feb; text-decoration: none; padding: 6px 10px; border-radius: 6px; display: inline-block }
+.nav-link:hover { background: rgba(31,111,235,0.06) }
+.nav-link.active { background: linear-gradient(90deg,#eef6ff,#f5fbff); color: #0b5bd7; font-weight: 700; box-shadow: inset 0 -2px 0 rgba(11,91,215,0.06) }
+
+/* Cards */
+.card { background: white; padding: 12px; border-radius: 6px; box-shadow: 0 2px 6px rgba(12,24,40,0.04); }
+
+/* Forms */
+input, button { font-family: inherit }
+input { padding: 8px; border: 1px solid #d7dbe4; border-radius: 4px }
+button { padding: 8px 12px; border-radius: 4px; border: 1px solid transparent; background: #1f6feb; color: white; cursor: pointer }
+button[disabled] { opacity: 0.6; cursor: not-allowed }
+
+/* Product grid */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px }
+.product-card { background: white; padding: 12px; border-radius: 6px; border: 1px solid #eef1f6 }
+.product-card h4 { margin: 0 0 8px 0 }
+.product-card p { margin: 0 0 12px 0; color: #4b5563 }
+
+/* Product details */
+.product-details .card-qty { padding: 6px; border: 1px solid #d7dbe4; border-radius: 4px }
+
+/* Cards */
+.card { padding: 16px }
+
+/* Misc */
+.center { text-align: center }
+.muted { color: #6b7280 }
